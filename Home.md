@@ -75,4 +75,4 @@ En revanche à la ligne 9 on constate qu'en plus du mappage du tag [bckffcStd /]
 
 Pour modifier les définitions de tags et les mappage vous pouvez donc soit agir modifier directement le fichier, ou bien en créer un nouveau, et modifier le fichier la valeur du fichier ugd défini dans le [HEADER /].
 
-NOTA BENE : le fichier UGD sert également au séquencage des traitements. Dans notre exemple LES DEUX [include /] seront interprété AVANT le [bckffcStd /].
+NOTA BENE : le fichier UGD sert également au séquencage des traitements. Dans notre exemple LES DEUX [include /] seront interprétés AVANT le [bckffcStd /].
