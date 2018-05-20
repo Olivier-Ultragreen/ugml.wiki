@@ -14,7 +14,7 @@ A l'heure actuelle le projet n'est plus suivi et maintenu que par moi-même en P
 
 Très rapidement UGML peut-être comparé aux short tags de Wordpress. Le parseur remplace une chaine par une autre. Parlons Web. UGML vous permet de placer un "tag UGML" dans votre page HTML, lorsque le parseur rencontre ce tag, il le remplace par la chaine de retournée par la fonction PHP à laquelle vous avez associé le TAG.
 
-## Analysons ensemble un fichier UGML ?
+## Analysons ensemble un fichier UGML
 
 Prenons l'exemple d'un fichier UGML fourni en standard avec l'extension bckffc (pour backoffice).
 
