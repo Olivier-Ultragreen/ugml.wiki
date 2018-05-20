@@ -42,7 +42,10 @@ De façon très intuitive les [include /] permettent (dans leur définition clas
 
 Le parseur fonctionne de façon récursive, il est donc possible même si cela n'est pas recommandé de faire des include dans des includes jusqu'à epuisement des ressources mémoire ou CPU et même de créer un boucle infinie, donc attention à ce que vous faites :). 
 
+Comme le tag [bckffcStd /] n'est pas lui de compréhension intuitive il faut d'abord le [HEADER /]
 
+### LE [HEADER /]
 
+Le [HEADER /] est un tag particulier qui se trouve forcemment sur la première ligne du fichier UGML. Il défini un certain nombre de paires clé/valeurs qui pourrons être exploités plus tard. La seule paire clé qu'il est indispensable de définir pour tout fichier UGML est la clé ugd=||. Celle-ci permet au parseur de savoir comment interprêter les tags présents dans le fichier UGML. La valeur de cette clé indique au parseur quel fichier UGD contient le mappage des tags.
 
 
