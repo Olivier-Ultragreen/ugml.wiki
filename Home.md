@@ -54,7 +54,7 @@ Allons donc voir à quoi ressemble ce fichier UGD.
 
 Prenons l'exemple du fichier ug-bckffc.ugd vu précédemment et regardons ce qui nous intéresse plus particulièrement c'est à dire le mappage des tags [include /] et [bckffcStd /] présent dans le fichier UGML que nous étudions. Voici à quoi il ressemble.
 
-`
+<pre>
 DEFEXT=include=> parseUgml|
 DEFEXT=Services::makeInstance=> Services::makeInstance|public/ug-services-css.php
 DEFEXT=UGServicesCSSInjector=> UGServicesCSSInjector::call|public/ug-services-css.php
@@ -67,7 +67,7 @@ DEFEXT=bckffcStd=> bckffcInterface|public/ug-bckffc-mysql.php
 
 DEFEXT=selectRawData=> selectRawData|public/ug-pages-mysql.php
 DEFEXT=selectQueryToTpl=> selectQueryToTpl|public/ug-pages-mysql.php
-`
+</pre>
 
 Examinons pour commencer la première ligne. On y trouve la définition du tag [include /] et son mappage vers la fonction parseUgml. Cette fonction se trouvant dans le fichier scripts/php/core/api.php au coeur l'API UGML et chargé automatiquement par le parseur il n'est pas nécessaire de le préciser. 
 
