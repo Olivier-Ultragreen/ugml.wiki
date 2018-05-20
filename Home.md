@@ -46,6 +46,28 @@ Comme le tag [bckffcStd /] n'est pas lui de compréhension intuitive il faut d'a
 
 ### LE [HEADER /]
 
-Le [HEADER /] est un tag particulier qui se trouve forcemment sur la première ligne du fichier UGML. Il défini un certain nombre de paires clé/valeurs qui pourrons être exploités plus tard. La seule paire clé qu'il est indispensable de définir pour tout fichier UGML est la clé ugd=||. Celle-ci permet au parseur de savoir comment interprêter les tags présents dans le fichier UGML. La valeur de cette clé indique au parseur quel fichier UGD contient le mappage des tags.
+Le [HEADER /] est un tag particulier qui se trouve forcemment sur la première ligne du fichier UGML. Il défini un certain nombre de paires clé/valeurs qui pourrons être exploités plus tard. La seule paire clé qu'il est indispensable de définir pour tout fichier UGML est la clé ugd=||. Celle-ci permet au parseur de savoir comment interprêter les tags présents dans le fichier UGML. La valeur de cette clé indique au parseur quel fichier UGD contient le mappage des tags. C'est donc dans le fichier ug-bckffc.ugd qu'est défini ce que le parseur doit faire du tag [bckffcStd /] et même des tags [include /].
 
+Allons donc voir à quoi ressemble ce fichier UGD.
+
+### Les fichiers UGD
+
+Prenons l'exemple du fichier ug-bckffc.ugd vu précédemment et regardons ce qui nous intéresse plus particulièrement c'est à dire le mappage des tags [include /] et [bckffcStd /] présent dans le fichier UGML que nous étudions. Voici à quoi il ressemble.
+
+`
+DEFEXT=include=> parseUgml|
+DEFEXT=Services::makeInstance=> Services::makeInstance|public/ug-services-css.php
+DEFEXT=UGServicesCSSInjector=> UGServicesCSSInjector::call|public/ug-services-css.php
+
+DEFEXT=login=> bckffcActionLogin|public/ug-bckffc-mysql.php
+DEFEXT=checkSession=> bckffcActionCheckSession|public/ug-bckffc-mysql.php
+DEFEXT=rubrique=> bckffcActionACLRestrictedNav|public/ug-bckffc-mysql.php
+
+DEFEXT=bckffcStd=> bckffcInterface|public/ug-bckffc-mysql.php
+
+DEFEXT=selectRawData=> selectRawData|public/ug-pages-mysql.php
+DEFEXT=selectQueryToTpl=> selectQueryToTpl|public/ug-pages-mysql.php
+`
+
+Examinons pour commencer la première ligne. On y trouve la définition du tag [include /] et son mappage vers la fonction parseUgml. Cette fonction se trouvant dans le fichier scripts/php/core/api.php au coeur l'API UGML et chargé automatiquement par le parseur il n'est pas nécessaire de le préciser. En revanche à la ligne 9 on constate qu'en plus du mappage du tag [bckffcStd /] vers la fonction bckffcInterface, il est fait mention du fichier public/ug-bckffc-mysql.php (en fait scripts/php/ext/public/ug-bckffc-mysql.php) contenant la dîte fonction.
 
