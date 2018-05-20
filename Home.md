@@ -18,7 +18,7 @@ Très rapidement UGML peut-être comparé aux short tags de Wordpress. Le parseu
 
 Prenons l'exemple d'un fichier UGML fourni en standard avec l'extension bckffc (pour backoffice).
 
-`
+<pre>
 [HEADER ugd=|ug-bckffc.ugd| type=|root| lang=|fr| country=|FR| nav=|ok| title=|gestion des accès| position=|00| group=|root|/]
 [include file=|../templates/bckffc/bckffc-start.ugml|/]
 <div id="content">
@@ -31,7 +31,7 @@ Prenons l'exemple d'un fichier UGML fourni en standard avec l'extension bckffc (
 /]
 </div>
 [include file=|../templates/bckffc/bckffc-stop.ugml|/]
-`
+</pre>
 
 On y distingue plusieurs choses, un [HEADER /], 2 tags [include /], un tag [bckffcStd /] et un peu de HTML.
 Commençons par le plus simple.
