@@ -73,6 +73,6 @@ Examinons pour commencer la première ligne. On y trouve la définition du tag [
 
 En revanche à la ligne 9 on constate qu'en plus du mappage du tag [bckffcStd /] vers la fonction bckffcInterface, il est fait mention du fichier public/ug-bckffc-mysql.php (en fait scripts/php/ext/public/ug-bckffc-mysql.php) contenant la dîte fonction qui sera inclus par le parseur qui en fera un require_once.
 
-Pour modifier les définitions de tags et les mappage vous pouvez donc soit agir modifier directement le fichier, ou bien en créer un nouveau, et modifier le fichier la valeur du fichier ugd défini dans le header.
+Pour modifier les définitions de tags et les mappage vous pouvez donc soit agir modifier directement le fichier, ou bien en créer un nouveau, et modifier le fichier la valeur du fichier ugd défini dans le [HEADER /].
 
-
+NOTA BENE : le fichier UGD sert également au séquencage des traitements. Dans notre exemple LES DEUX [include /] seront interprété AVANT le [bckffcStd /].
