@@ -14,8 +14,35 @@ A l'heure actuelle le projet n'est plus suivi et maintenu que par moi-même en P
 
 Très rapidement UGML peut-être comparé aux short tags de Wordpress. Le parseur remplace une chaine par une autre. Parlons Web. UGML vous permet de placer un "tag UGML" dans votre page HTML, lorsque le parseur rencontre ce tag, il le remplace par la chaine de retournée par la fonction PHP à laquelle vous avez associé le TAG.
 
+## Analysons ensemble un fichier UGML ?
+
+Prenons l'exemple d'un fichier UGML fourni en standard avec l'extension bckffc (pour backoffice).
+
+`
+[HEADER ugd=|ug-bckffc.ugd| type=|root| lang=|fr| country=|FR| nav=|ok| title=|gestion des accès| position=|00| group=|root|/]
+[include file=|../templates/bckffc/bckffc-start.ugml|/]
+<div id="content">
+[bckffcStd 
+	table=|bckffc_user| 
+	globalActions=|add,import,export| 
+	itemActions=|edit,copy,delete| 
+	groupActions=|delete|
+	limit=|10|
+/]
+</div>
+[include file=|../templates/bckffc/bckffc-stop.ugml|/]
+`
+
+On y distingue plusieurs choses, un [HEADER /], 2 tags [include /], un tag [bckffcStd /] et un peu de HTML.
+Commençons par le plus simple.
+
+### Les [include /]
+
+De façon très intuitive les [include /] permettent (dans leur définition classique, mais nous y reviendrons) d'inclure à l'endroit ou ils se trouvent le contenu du fichier défini via le paramètre file=||. Notons que, toujours dans cette utilisation classique du tag, les fichiers bckffc-start.ugml, et bckffc-stop.ugml seront interprétés par le parseur avant de remplacer les tags correspondants. 
+
+Le parseur fonctionne de façon récursive, il est donc possible même si cela n'est pas recommandé de faire des include dans des includes jusqu'à epuisement des ressources mémoire ou CPU et même de créer un boucle infinie, donc attention à ce que vous faites :). 
 
 
 
 
- 
+
