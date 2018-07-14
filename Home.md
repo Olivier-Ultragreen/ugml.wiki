@@ -8,7 +8,7 @@ Si ça intéresse quelqu'un je pourrai vous faire un historique plus complet et 
 
 ## Etat de l'art
 
-A l'heure actuelle le projet n'est plus suivi et maintenu que par moi-même en PHP. Les projets de parseur en Ruby/C ayant été abandonné faute de temps. Et se limite dans ses applications à Web.
+A l'heure actuelle le projet n'est plus suivi et maintenu que par moi-même en PHP. Les projets de parseur en Ruby/C ayant été abandonné faute de temps. Et se limite dans à ses applications Web.
 
 ## Fonctionnement
 
