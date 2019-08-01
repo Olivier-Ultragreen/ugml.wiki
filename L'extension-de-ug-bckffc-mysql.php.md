@@ -17,3 +17,10 @@ Pour peu que vous respectiez certaines conventions de nommage vous pourrez faire
 
 ## Développement/construction par convention
 
+Les conventions cités ci-après sont celles recommandées et intégrées par défaut, elles peuvent-être modifiées par codage/configuration. Nous verrons peut-être plus tard comment.
+
+### Les conventions de bases
+
+1. Le premier champ de la table doit être nommé id, être une clé primaire et être en auto-incrément.
+2. Les clés étrangères doivent-être nommées id_{$table}
+3. Si une table A contient un clé étrangères id_B (de la table B donc), B doit contenir un champ label, ou label_{$lang}
