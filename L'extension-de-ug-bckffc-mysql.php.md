@@ -24,3 +24,23 @@ Les conventions cités ci-après sont celles recommandées et intégrées par d�
 1. Le premier champ de la table doit être nommé id, être une clé primaire et être en auto-incrément.
 2. Les clés étrangères doivent-être nommées id_{$table}
 3. Si une table A contient un clé étrangères id_B (de la table B donc), B doit contenir un champ label, ou label_{$lang}
+
+Ces conventions de base sont à mon sens les plus utiles. 
+Combinées, elles permettent : 
+* en mode liste - l'affichage de label en lieu et place de la valeur numérique de la clé
+* en ajout/modification - l'affichage d'un select permettant de choisir la clé (via le label associé)
+
+4. les champs type TEXT ou nommé _txt, _html seront affichés 
+* en mode liste - sous forme de texte brut (pas de tag html) tronqué à 200 caractères 
+* en ajout/modification - dans un champ textarea
+
+5. les champs enum seront affichés 
+* en mode liste - en valeur brute ou traduction si elle existe
+* en ajout/modification - sous forme d'un champ select
+
+6. les champs nommés "pwd" seront affichés
+* en mode liste - en valeur brute tel que dans la base soit encodé en md5
+* en ajout/modification - sous forme d'un champ text vide à remplir
+
+7. les champs nommés id_parent
+Ils pointent vers un enregistrement de la même table pour les structures en arbre, l'affichage se fait de la même façon que pour les clés étrangères.
