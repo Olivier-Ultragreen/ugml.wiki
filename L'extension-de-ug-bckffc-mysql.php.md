@@ -49,3 +49,11 @@ Ils pointent vers un enregistrement de la même table pour les structures en arb
 Ils permettent l'upload d'un fichier associé à l'enregistrement dans le répertoire media/_upload/. Le fichier uploadé est renommé avec un identifiant unique {$table}.{$id}.{$name}.{$ext} ou $ext est l'extension originale du fichier.
 * en mode liste - un lien vers _blank ouvrant le fichier uploadé
 * en ajout/modification - sous forme d'un champ file permettant l'upload d'un fichier
+
+## Champs réservés
+### Le champ id
+Ce champ est obligatoire. Ce doit être le premier champ de la table doit être nommé id, être une clé primaire et être en auto-incrément.
+### Le champ inserted_at
+Si ce champ existe dans la table il sera rempli au moment de l'ajout en base avec un datetime au format ISO Y-m-d H:i:s.
+### Le champ updated_at
+Si ce champ existe dans la table il sera rempli à chaque modification de l'enregistrement avec un datetime au format ISO Y-m-d H:i:s.
