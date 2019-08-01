@@ -50,6 +50,11 @@ Ils permettent l'upload d'un fichier associé à l'enregistrement dans le réper
 * en mode liste - un lien vers _blank ouvrant le fichier uploadé
 * en ajout/modification - sous forme d'un champ file permettant l'upload d'un fichier
 
+9. en l'absence de convention (pas de problème)
+Par défaut seront affiché 
+* en mode liste - la valeur brute tel que dans la base
+* en ajout/modification - la valeur brute dans un champ text
+
 ## Champs réservés
 ### Le champ id
 Ce champ est obligatoire. Ce doit être le premier champ de la table doit être nommé id, être une clé primaire et être en auto-incrément.
