@@ -44,3 +44,8 @@ Combinées, elles permettent :
 
 7. les champs nommés id_parent
 Ils pointent vers un enregistrement de la même table pour les structures en arbre, l'affichage se fait de la même façon que pour les clés étrangères.
+
+8. les champs file_{$name}
+Ils permettent l'upload d'un fichier associé à l'enregistrement dans le répertoire media/_upload/. Le fichier uploadé est renommé avec un identifiant unique {$table}.{$id}.{$name}.{$ext} ou $ext est l'extension originale du fichier.
+* en mode liste - un lien vers _blank ouvrant le fichier uploadé
+* en ajout/modification - sous forme d'un champ file permettant l'upload d'un fichier
